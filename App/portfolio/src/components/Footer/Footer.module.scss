@@ -1,0 +1,9 @@
+
+@use "../../styles/variables";
+.footer {
+  margin-top: 80px;
+  padding: 32px 0;
+  text-align: center;
+  background: variables.$secondary-color;
+  color: variables.$white;
+}

@@ -1,0 +1,29 @@
+[
+    {
+      "id": 1,
+      "title": "Weather App",
+      "description": "Приложение прогноза погоды на React.",
+      "image": "/project-1.jpg",
+      "technologies": ["React", "SCSS"],
+      "github": "https://github.com/yourname/weather-app",
+      "demo": "https://weather-app-demo.netlify.app"
+    },
+    {
+      "id": 2,
+      "title": "Todo App",
+      "description": "Приложение для управления задачами.",
+      "image": "/project-2.jpg",
+      "technologies": ["React", "JavaScript"],
+      "github": "https://github.com/yourname/todo-app",
+      "demo": "https://todo-demo.netlify.app"
+    },
+    {
+      "id": 3,
+      "title": "Landing Page",
+      "description": "Адаптивный лендинг по макету Figma.",
+      "image": "/project-3.jpg",
+      "technologies": ["HTML", "SCSS"],
+      "github": "https://github.com/yourname/landing-page",
+      "demo": "https://landing-demo.netlify.app"
+    }
+  ]

@@ -1,0 +1,33 @@
+@use "../../styles/variables";
+.header {
+  background: variables.$white;
+  box-shadow: variables.$shadow;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.wrapper {
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.logo {
+  font-size: 24px;
+  font-weight: 700;
+  color: variables.$primary-color;
+}
+.nav {
+  display: flex;
+  gap: 24px;
+  a {
+    font-weight: 500;
+    transition: variables.$transition;
+  }
+  a:hover {
+    color: variables.$primary-color;
+  }
+}
+.active {
+  color: variables.$primary-color;
+}

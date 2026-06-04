@@ -1,0 +1,49 @@
+@use "./variables";
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+* {
+  margin: 0;
+  padding: 0;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  min-width: 320px;
+  font-family:
+    Inter,
+    Arial,
+    sans-serif;
+  background: variables.$background-color;
+  color: variables.$text-color;
+  line-height: 1.6;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+ul,
+ol {
+  list-style: none;
+}
+button,
+input,
+textarea {
+  font: inherit;
+}
+img {
+  max-width: 100%;
+  display: block;
+}
+main {
+  min-height: calc(100vh - 140px);
+}
+.container {
+  width: 100%;
+  max-width: variables.$container-width;
+  margin: 0 auto;
+  padding: 0 16px;
+}

@@ -1,0 +1,40 @@
+@use "../../styles/variables";
+.card {
+  background: variables.$white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: variables.$shadow;
+}
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+.content {
+  padding: 20px;
+}
+.content h3 {
+  margin-bottom: 12px;
+}
+.content p {
+  margin-bottom: 16px;
+}
+.tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+.tech span {
+  padding: 6px 12px;
+  border-radius: 6px;
+  background: #eef2ff;
+}
+.links {
+  display: flex;
+  gap: 12px;
+}
+.links a {
+  color: variables.$primary-color;
+  font-weight: 600;
+}

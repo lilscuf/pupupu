@@ -1,0 +1,26 @@
+@mixin container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 16px;
+  }
+  @mixin flex-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  @mixin button-reset {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+  }
+//   @mixin mobile {
+//     max-width: 767px {
+//       @content;
+//     }
+//   }
+//   @mixin tablet {
+//     max-width: 1023px {
+//       @content;
+//     }
+//   }

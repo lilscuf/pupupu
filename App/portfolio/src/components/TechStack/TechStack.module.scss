@@ -1,0 +1,20 @@
+@use "../../styles/variables";
+.stack {
+  margin-top: 60px;
+}
+.stack h2 {
+  margin-bottom: 24px;
+}
+.list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+.item {
+  padding: 10px 16px;
+  border-radius: 8px;
+  background: variables.$white;
+  box-shadow: variables.$shadow;
+  font-weight: 500;
+}
